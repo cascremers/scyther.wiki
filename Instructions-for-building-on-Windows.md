@@ -13,7 +13,7 @@ The following are instructions for building Scyther **on a Windows host**.
       
     You can then reload your `~/.bash_profile` with the following:  
     `. ~/.bash_profile`
-4. Clone the repository. There is a [fork available (SamJakob/scyther)](https://github.com/SamJakob/scyther) that patches the scripts for Windows build support. You can do so with:
+4. Clone the repository. You can do so with:
     `pacman -S git` (to install Git)  
     `git clone https://github.com/cascremers/scyther`
 5. Install the necessary dependencies (Python 3, GNU Flex and GNU Bison - both tools for creating and implementing programming language grammars), and run the pre-requisite script (to set version information).
@@ -24,4 +24,4 @@ The following are instructions for building Scyther **on a Windows host**.
 ## Troubleshooting
 * If you get the error 'Don't know how to build for Win32', and above this message you see 'Could not find Build-Win32.cmake' run the following command:  
     `cp BuildUnix-Win32.cmake Build-Win32.cmake`  
-    (here, the source platform and the destination platform are recognized as Win32 - rather than the source platform being Unix which means it expects a file called `Build-Win32.cmake` even under MSYS2, to solve the problem we just copy the file so that it has the expected name as that build script will work under MSYS2). The fork mentioned in step #4 has this file already, so this step isn't required, and if this fork is later merged, this step won't be required at all.
+    (here, the source platform and the destination platform are recognized as Win32 - rather than the source platform being Unix which means it expects a file called `Build-Win32.cmake` even under MSYS2, to solve the problem we just copy the file so that it has the expected name as that build script will work under MSYS2).
