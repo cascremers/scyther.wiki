@@ -1,4 +1,10 @@
-1. Download and install [MSys2](https://www.msys2.org) for Windows (this provides a UNIX-like environment for building on Windows).
+The following are instructions for building Scyther **on a Windows host**.
+> To cross-compile Windows from a **\*nix host (i.e., macOS or Linux)**, install the dependency referred to in the README and then simply run the following:  
+> `cd ./src; ./subbuild-unix-w32.sh`
+
+# Building Scyther on Windows
+
+1. Download and install [MSYS2](https://www.msys2.org) for Windows (this provides a UNIX-like environment for building on Windows).
 2. Install the MINGW64 cross-compiler (this is different to the `ucrt` version specified in the instructions, and additionally the `make` program for UNIX makefiles and the `cmake` build system by running the following in the MSYS2 terminal:  
     `pacman -S mingw-w64-cross-toolchain make cmake`  
     > (if this step becomes outdated, you could just follow the instructions on the MSYS2 setup page, modify `src/BuildUnix-Win32.cmake` and then subsequently install `make` and `cmake` however this will enable parity with the instructions for building the Windows binary on Ubuntu - if unclear, simply follow this step as-is).
